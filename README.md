@@ -35,7 +35,7 @@ The script needs two files from the Linnarsson lab website:
 - `exprstrings.js`
 
 
-## Cache Download
+## Cache download
 
 ```bash
 mkdir output/cache
@@ -49,7 +49,7 @@ Then run:
 python adolmouse_cluster_celltype_search.py
 ```
 
-## Basic Usage
+## Basic usage
 
 
 ```bash
